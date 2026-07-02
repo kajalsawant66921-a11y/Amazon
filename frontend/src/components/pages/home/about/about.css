@@ -1,0 +1,50 @@
+.fashion-container{
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.fashion-card{
+    text-align: center;
+}
+
+.fashion-card img{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;   /* circle image */
+    object-fit: cover;
+}
+
+.fashion-card h4{
+    margin-top: 10px;
+    font-size: 18px;
+}
+.slider{
+    width: 100%;
+    overflow: hidden;
+    margin-top: 50px;
+}
+
+.slide-track{
+    display: flex;
+    gap: 20px;
+    animation: scroll 10s linear infinite;
+}
+
+.slide-track img{
+    width: 900px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@keyframes scroll{
+    0%{
+        transform: translateX(20%);
+    }
+    100%{
+        transform: translateX(-20%);
+    }
+}
